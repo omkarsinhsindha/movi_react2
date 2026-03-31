@@ -1,22 +1,21 @@
+
 import { initializeApp } from "firebase/app";
+
+
 import { getDatabase } from "firebase/database";
 
-// Firebase configuration
+
 const firebaseConfig = {
-  apiKey: "your_api_key",
-  authDomain: "movie-c1dd8.firebaseapp.com",
-  projectId: "movie-c1dd8",
-  storageBucket: "movie-c1dd8.appspot.com",
-  messagingSenderId: "764950517297",
-  appId: "1:764950517297:web:4a700129c0746e69072710",
-  databaseURL: "https://movie-c1dd8-default-rtdb.firebaseio.com/"
+  apiKey: "AIzaSyD2lE0tKJViDMbk7oaQoVizQAdnr6z7dyc",
+  authDomain: "movie-52b0b.firebaseapp.com",
+  projectId: "movie-52b0b",
+  storageBucket: "movie-52b0b.firebasestorage.app",
+  messagingSenderId: "552695753039",
+  appId: "1:552695753039:web:ddb122d46b7d0b388b7d3a"
 };
 
-// Initialize Firebase
+
 const app = initializeApp(firebaseConfig);
 
-// Initialize Realtime Database
-const db = getDatabase(app);
 
-// Export database
-export { db };
+export const db = getDatabase(app);
